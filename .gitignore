@@ -1,0 +1,27 @@
+# Build directories
+/build/
+/out/
+/.vs/
+/cmake-build-*/
+
+# Compiled binaries & artifacts
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+*.so
+
+# User/IDE files
+*.user
+*.suo
+*.sln
+*.vcxproj*
+.DS_Store
+Thumbs.db
+
+# Dear ImGui window layout (written at runtime)
+imgui.ini
