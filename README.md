@@ -5,9 +5,7 @@ A cozy single-player farming game on procedurally generated alien worlds, built 
 ## Requirements
 
 - CMake 3.25 or later and Ninja.
-- A C++20 compiler: MSYS2 UCRT64 GCC or MSVC (Visual Studio 2022).
-- A GPU and driver with OpenGL 4.6 core profile support.
-- Git, because CMake downloads every dependency on the first configure.
+- A C++17 compiler: MSYS2 UCRT64 GCC or MSVC (Visual Studio 2022).
 
 To install the MSYS2 toolchain, run this in an MSYS2 UCRT64 shell:
 
